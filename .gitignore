@@ -1,0 +1,9 @@
+node_modules/
+frontend/dist/
+.env
+.env.*
+.vercel/
+raw_data/*.csv
+processed_data/
+.vercel
+.env*
